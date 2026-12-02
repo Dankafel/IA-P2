@@ -1,0 +1,166 @@
+Turno 1 (persona): Ir a Bahía y pescar con red
+    Red, dado d4 = 1: captura 0 pezes.
+Turno 2 (PNJ): Ir a Bahía y pescar con anzuelo
+    Dado d6 = 5 (se necesitaba 4 o más): captura 1 pez.
+Turno 3 (persona): Ir a Arrecife y pescar con anzuelo
+    Dado d6 = 2 (se necesitaba 4 o más): no captura.
+Turno 4 (PNJ): Quedarse en Bahía y pescar con anzuelo
+    Dado d6 = 2 (se necesitaba 3 o más): no captura.
+
+======================================================================
+ÁRBOL DE LOS DOS ÚLTIMOS TURNOS (valores desde el punto de vista del PNJ)
+======================================================================
+[MIN (persona)] turno 5  valor = +0.6667
+  estado: pos(P=Arrecife, PNJ=Bahía) pts(P=0, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+  - Ir a Manglar y pescar con anzuelo   [AZAR] valor = +1.0000
+      p = 0.1667  ->
+            [MAX (PNJ)] turno 6  valor = +1.0000
+              estado: pos(P=Manglar, PNJ=Bahía) pts(P=0, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +1.0000
+                  p = 1.0000  -> FIN 0-2 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.3333  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.6667  -> FIN 0-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-4 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.5000  -> FIN 0-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-8 (gana PNJ, valor +1)
+      p = 0.8333  ->
+            [MAX (PNJ)] turno 6  valor = +1.0000
+              estado: pos(P=Manglar, PNJ=Bahía) pts(P=1, PNJ=2) peces[Man=2,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +1.0000
+                  p = 1.0000  -> FIN 1-2 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.3333  -> FIN 1-2 (gana PNJ, valor +1)
+                  p = 0.6667  -> FIN 1-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 1-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 1-4 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 1-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 1-2 (gana PNJ, valor +1)
+                  p = 0.5000  -> FIN 1-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 1-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 1-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 1-8 (gana PNJ, valor +1)
+  - Ir a Bahía y pescar con anzuelo   [AZAR] valor = +0.7500
+      p = 0.5000  ->
+            [MAX (PNJ)] turno 6  valor = +1.0000
+              estado: pos(P=Bahía, PNJ=Bahía) pts(P=0, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +1.0000
+                  p = 1.0000  -> FIN 0-2 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.5000  -> FIN 0-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.7500  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-4 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.5000  -> FIN 0-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-8 (gana PNJ, valor +1)
+      p = 0.5000  ->
+            [MAX (PNJ)] turno 6  valor = +0.5000
+              estado: pos(P=Bahía, PNJ=Bahía) pts(P=2, PNJ=2) peces[Man=3,Bah=1,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +0.0000
+                  p = 1.0000  -> FIN 2-2 (empate, valor +0)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +0.5000
+                  p = 0.5000  -> FIN 2-2 (empate, valor +0)
+                  p = 0.5000  -> FIN 2-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +0.2500
+                  p = 0.7500  -> FIN 2-2 (empate, valor +0)
+                  p = 0.2500  -> FIN 2-4 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +0.5000
+                  p = 0.5000  -> FIN 2-2 (empate, valor +0)
+                  p = 0.5000  -> FIN 2-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +0.5000
+                  p = 0.5000  -> FIN 2-2 (empate, valor +0)
+                  p = 0.2500  -> FIN 2-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 2-8 (gana PNJ, valor +1)
+  - Quedarse en Arrecife y pescar con anzuelo   [AZAR] valor = +0.6667
+      p = 0.5000  ->
+            [MAX (PNJ)] turno 6  valor = +1.0000
+              estado: pos(P=Arrecife, PNJ=Bahía) pts(P=0, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +1.0000
+                  p = 1.0000  -> FIN 0-2 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.3333  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.6667  -> FIN 0-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-4 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.6667  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.3333  -> FIN 0-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.7500  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-5 (gana PNJ, valor +1)
+      p = 0.5000  ->
+            [MAX (PNJ)] turno 6  valor = +0.3333
+              estado: pos(P=Arrecife, PNJ=Bahía) pts(P=3, PNJ=2) peces[Man=3,Bah=2,Arr=3,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = -1.0000
+                  p = 1.0000  -> FIN 3-2 (gana persona, valor -1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +0.3333
+                  p = 0.3333  -> FIN 3-2 (gana persona, valor -1)
+                  p = 0.6667  -> FIN 3-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +0.0000
+                  p = 0.5000  -> FIN 3-2 (gana persona, valor -1)
+                  p = 0.2500  -> FIN 3-4 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 3-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = -0.3333
+                  p = 0.6667  -> FIN 3-2 (gana persona, valor -1)
+                  p = 0.3333  -> FIN 3-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = -0.5000
+                  p = 0.7500  -> FIN 3-2 (gana persona, valor -1)
+                  p = 0.2500  -> FIN 3-5 (gana PNJ, valor +1)
+  - Ir a Mar abierto y pescar con anzuelo   [AZAR] valor = +0.8333
+      p = 0.8333  ->
+            [MAX (PNJ)] turno 6  valor = +1.0000
+              estado: pos(P=Mar abierto, PNJ=Bahía) pts(P=0, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=1] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = +1.0000
+                  p = 1.0000  -> FIN 0-2 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.3333  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.6667  -> FIN 0-4 (gana PNJ, valor +1)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-4 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.5000  -> FIN 0-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +1.0000
+                  p = 0.5000  -> FIN 0-2 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 0-8 (gana PNJ, valor +1)
+      p = 0.1667  ->
+            [MAX (PNJ)] turno 6  valor = +0.0000
+              estado: pos(P=Mar abierto, PNJ=Bahía) pts(P=4, PNJ=2) peces[Man=3,Bah=2,Arr=4,Mar=0] red(P=0,PNJ=1) carn(P=0,PNJ=0)
+              - Ir a Puerto (sin pesca)   [AZAR] valor = -1.0000
+                  p = 1.0000  -> FIN 4-2 (gana persona, valor -1)
+              - Quedarse en Bahía y pescar con anzuelo   [AZAR] valor = -0.3333
+                  p = 0.3333  -> FIN 4-2 (gana persona, valor -1)
+                  p = 0.6667  -> FIN 4-4 (empate, valor +0)
+              - Quedarse en Bahía y pescar con red   [AZAR] valor = -0.2500
+                  p = 0.5000  -> FIN 4-2 (gana persona, valor -1)
+                  p = 0.2500  -> FIN 4-4 (empate, valor +0)
+                  p = 0.2500  -> FIN 4-6 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con anzuelo   [AZAR] valor = +0.0000
+                  p = 0.5000  -> FIN 4-2 (gana persona, valor -1)
+                  p = 0.5000  -> FIN 4-5 (gana PNJ, valor +1)
+              - Ir a Arrecife y pescar con red   [AZAR] valor = +0.0000
+                  p = 0.5000  -> FIN 4-2 (gana persona, valor -1)
+                  p = 0.2500  -> FIN 4-5 (gana PNJ, valor +1)
+                  p = 0.2500  -> FIN 4-8 (gana PNJ, valor +1)

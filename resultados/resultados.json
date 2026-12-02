@@ -1,0 +1,425 @@
+{
+  "base": {
+    "exp1": {
+      "valor_inicial": -0.11805555555555557,
+      "nodos_arbol_completo": 708967,
+      "estados_de_decision_unicos": 7221,
+      "tiempo_s": 0.22820791899999904,
+      "acciones": [
+        [
+          "Quedarse en Puerto (sin pesca)",
+          0.5908564814814815
+        ],
+        [
+          "Ir a Manglar y pescar con anzuelo",
+          0.042052469135802455
+        ],
+        [
+          "Ir a Manglar y pescar con red",
+          0.2372685185185185
+        ],
+        [
+          "Ir a Bahía y pescar con anzuelo",
+          -0.11805555555555557
+        ],
+        [
+          "Ir a Bahía y pescar con red",
+          0.007908950617283916
+        ]
+      ],
+      "mejor_primera_accion": "Ir a Bahía y pescar con anzuelo",
+      "mejor_valor": -0.11805555555555557
+    },
+    "exp2": {
+      "partidas": 10000,
+      "gana_pnj": 4289,
+      "empates": 105,
+      "gana_persona": 5606,
+      "promedio": -0.1317,
+      "error_estandar": 0.009860285671488039,
+      "ic95": [
+        -0.15102615991611656,
+        -0.11237384008388346
+      ],
+      "valor_teorico": -0.11805555555555557,
+      "dentro_ic95": true,
+      "zona_por_turno": {
+        "0": {
+          "1": {
+            "2": 10000
+          },
+          "2": {
+            "3": 10000
+          },
+          "3": {
+            "2": 4986,
+            "4": 1967,
+            "3": 2202,
+            "1": 845
+          }
+        },
+        "1": {
+          "1": {
+            "2": 10000
+          },
+          "2": {
+            "3": 9187,
+            "2": 813
+          },
+          "3": {
+            "3": 6429,
+            "4": 2139,
+            "2": 731,
+            "1": 701
+          }
+        }
+      },
+      "carnada_uso": {
+        "0": {},
+        "1": {}
+      },
+      "carnada_total": {
+        "0": 0,
+        "1": 0
+      },
+      "pescas_por_partida": {
+        "0": 3.0,
+        "1": 3.0
+      },
+      "arrecife_mar_por_partida": {
+        "0": 1.4169,
+        "1": 1.7755
+      },
+      "mar_por_partida": {
+        "0": 0.1967,
+        "1": 0.2139
+      }
+    },
+    "exp3": {
+      "minimax|azar": {
+        "victorias": 737,
+        "empates": 51,
+        "derrotas": 212,
+        "promedio": 0.525
+      },
+      "minimax|voraz": {
+        "victorias": 538,
+        "empates": 31,
+        "derrotas": 431,
+        "promedio": 0.107
+      },
+      "voraz|azar": {
+        "victorias": 669,
+        "empates": 92,
+        "derrotas": 239,
+        "promedio": 0.43
+      },
+      "voraz|voraz": {
+        "victorias": 390,
+        "empates": 58,
+        "derrotas": 552,
+        "promedio": -0.162
+      },
+      "azar|azar": {
+        "victorias": 399,
+        "empates": 154,
+        "derrotas": 447,
+        "promedio": -0.048
+      },
+      "azar|voraz": {
+        "victorias": 195,
+        "empates": 79,
+        "derrotas": 726,
+        "promedio": -0.531
+      }
+    }
+  },
+  "A": {
+    "exp1": {
+      "valor_inicial": -0.10590277777777776,
+      "nodos_arbol_completo": 4717156,
+      "estados_de_decision_unicos": 25591,
+      "tiempo_s": 1.1007126120000095,
+      "acciones": [
+        [
+          "Quedarse en Puerto (sin pesca)",
+          0.6666666666666666
+        ],
+        [
+          "Ir a Manglar y pescar con anzuelo",
+          0.0556841563786008
+        ],
+        [
+          "Ir a Manglar y pescar con anzuelo + carnada",
+          0.10532407407407406
+        ],
+        [
+          "Ir a Manglar y pescar con red",
+          0.24787808641975304
+        ],
+        [
+          "Ir a Bahía y pescar con anzuelo",
+          -0.10590277777777776
+        ],
+        [
+          "Ir a Bahía y pescar con anzuelo + carnada",
+          -0.08005401234567902
+        ],
+        [
+          "Ir a Bahía y pescar con red",
+          0.0219907407407407
+        ]
+      ],
+      "mejor_primera_accion": "Ir a Bahía y pescar con anzuelo",
+      "mejor_valor": -0.10590277777777776
+    },
+    "exp2": {
+      "partidas": 10000,
+      "gana_pnj": 4426,
+      "empates": 205,
+      "gana_persona": 5369,
+      "promedio": -0.0943,
+      "error_estandar": 0.009852434117810917,
+      "ic95": [
+        -0.1136107708709094,
+        -0.07498922912909059
+      ],
+      "valor_teorico": -0.10590277777777776,
+      "dentro_ic95": true,
+      "zona_por_turno": {
+        "0": {
+          "1": {
+            "2": 10000
+          },
+          "2": {
+            "3": 10000
+          },
+          "3": {
+            "4": 5097,
+            "2": 3902,
+            "3": 1001
+          }
+        },
+        "1": {
+          "1": {
+            "2": 3330,
+            "1": 6670
+          },
+          "2": {
+            "3": 9197,
+            "2": 803
+          },
+          "3": {
+            "1": 477,
+            "3": 6905,
+            "4": 1867,
+            "2": 751
+          }
+        }
+      },
+      "carnada_uso": {
+        "0": {
+          "2|3": 7291,
+          "3|4": 868,
+          "3|2": 840,
+          "3|3": 1001
+        },
+        "1": {
+          "2|3": 6267,
+          "3|3": 1061,
+          "3|2": 562,
+          "3|1": 192
+        }
+      },
+      "carnada_total": {
+        "0": 10000,
+        "1": 8082
+      },
+      "pescas_por_partida": {
+        "0": 3.0,
+        "1": 3.0
+      },
+      "arrecife_mar_por_partida": {
+        "0": 1.6098,
+        "1": 1.7969
+      },
+      "mar_por_partida": {
+        "0": 0.5097,
+        "1": 0.1867
+      }
+    },
+    "exp3": {
+      "minimax|azar": {
+        "victorias": 748,
+        "empates": 43,
+        "derrotas": 209,
+        "promedio": 0.539
+      },
+      "minimax|voraz": {
+        "victorias": 487,
+        "empates": 13,
+        "derrotas": 500,
+        "promedio": -0.013
+      },
+      "voraz|azar": {
+        "victorias": 639,
+        "empates": 76,
+        "derrotas": 285,
+        "promedio": 0.354
+      },
+      "voraz|voraz": {
+        "victorias": 284,
+        "empates": 75,
+        "derrotas": 641,
+        "promedio": -0.357
+      },
+      "azar|azar": {
+        "victorias": 415,
+        "empates": 130,
+        "derrotas": 455,
+        "promedio": -0.04
+      },
+      "azar|voraz": {
+        "victorias": 182,
+        "empates": 104,
+        "derrotas": 714,
+        "promedio": -0.532
+      }
+    }
+  },
+  "B": {
+    "exp1": {
+      "valor_inicial": -0.09040436921296297,
+      "nodos_arbol_completo": 1878537,
+      "estados_de_decision_unicos": 16074,
+      "tiempo_s": 0.570525406999991,
+      "acciones": [
+        [
+          "Quedarse en Puerto (sin pesca)",
+          0.4638671875
+        ],
+        [
+          "Ir a Manglar y pescar con anzuelo",
+          0.1085551697530864
+        ],
+        [
+          "Ir a Manglar y pescar con red",
+          0.28399884259259256
+        ],
+        [
+          "Ir a Bahía y pescar con anzuelo",
+          -0.09040436921296297
+        ],
+        [
+          "Ir a Bahía y pescar con red",
+          0.022318522135416657
+        ]
+      ],
+      "mejor_primera_accion": "Ir a Bahía y pescar con anzuelo",
+      "mejor_valor": -0.09040436921296297
+    },
+    "exp2": {
+      "partidas": 10000,
+      "gana_pnj": 4183,
+      "empates": 657,
+      "gana_persona": 5160,
+      "promedio": -0.0977,
+      "error_estandar": 0.009616897601199006,
+      "ic95": [
+        -0.11654911929835005,
+        -0.07885088070164994
+      ],
+      "valor_teorico": -0.09040436921296297,
+      "dentro_ic95": true,
+      "zona_por_turno": {
+        "0": {
+          "1": {
+            "2": 10000
+          },
+          "2": {
+            "3": 10000
+          },
+          "3": {
+            "3": 3222,
+            "2": 4275,
+            "1": 1807,
+            "4": 696
+          }
+        },
+        "1": {
+          "1": {
+            "2": 10000
+          },
+          "2": {
+            "2": 6220,
+            "3": 3780
+          },
+          "3": {
+            "2": 3155,
+            "1": 684,
+            "4": 1163,
+            "3": 4998
+          }
+        }
+      },
+      "carnada_uso": {
+        "0": {},
+        "1": {}
+      },
+      "carnada_total": {
+        "0": 0,
+        "1": 0
+      },
+      "pescas_por_partida": {
+        "0": 3.0,
+        "1": 3.0
+      },
+      "arrecife_mar_por_partida": {
+        "0": 1.3918,
+        "1": 0.9941
+      },
+      "mar_por_partida": {
+        "0": 0.0696,
+        "1": 0.1163
+      }
+    },
+    "exp3": {
+      "minimax|azar": {
+        "victorias": 727,
+        "empates": 72,
+        "derrotas": 201,
+        "promedio": 0.526
+      },
+      "minimax|voraz": {
+        "victorias": 492,
+        "empates": 80,
+        "derrotas": 428,
+        "promedio": 0.064
+      },
+      "voraz|azar": {
+        "victorias": 638,
+        "empates": 111,
+        "derrotas": 251,
+        "promedio": 0.387
+      },
+      "voraz|voraz": {
+        "victorias": 416,
+        "empates": 93,
+        "derrotas": 491,
+        "promedio": -0.075
+      },
+      "azar|azar": {
+        "victorias": 441,
+        "empates": 146,
+        "derrotas": 413,
+        "promedio": 0.028
+      },
+      "azar|voraz": {
+        "victorias": 198,
+        "empates": 106,
+        "derrotas": 696,
+        "promedio": -0.498
+      }
+    }
+  }
+}
