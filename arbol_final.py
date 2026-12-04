@@ -1,10 +1,4 @@
 """
-arbol_final.py -- Imprime el árbol de los DOS ÚLTIMOS TURNOS de una partida real,
-con los valores minimax de cada nodo. Sirve para comprobar el cálculo a mano que
-pide el informe (entregable 2).
-
-Juega una partida (semilla fija) hasta antes del turno 5 y desde ahí imprime:
-    turno 5 (persona, nodo MIN) -> azar -> turno 6 (PNJ, nodo MAX) -> azar -> final
 
 Uso:
     python arbol_final.py --variante base --semilla 3 --persona minimax
