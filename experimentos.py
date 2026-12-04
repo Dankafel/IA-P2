@@ -11,7 +11,6 @@ Uso:
     python experimentos.py --partidas 20000 --semilla 7
     python experimentos.py --variantes base A    # solo algunas configuraciones
 
-Escribe resultados/resultados.json y resultados/resultados.md (tablas listas para el informe).
 """
 
 import argparse
